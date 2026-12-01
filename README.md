@@ -2,42 +2,18 @@
 
 Projeto desenvolvido com React + Vite, JavaScript e CSS puro para a atividade de Programação para Internet do IFRN.
 
-## Como executar
+## Link Vercel
 
-1. Instale o Node.js (versão LTS).
-2. Abra esta pasta no VS Code.
-3. Abra o terminal dentro da pasta do projeto.
-4. Execute:
+(https://landing-page-1p8nzt1qy-kaue-a54d.vercel.app)
 
-```bash
-npm install
-npm run dev
-```
 
-5. Acesse o endereço local mostrado no terminal (normalmente `http://localhost:5173`).
+## Páginas do projeto
+<img width="1890" height="891" alt="Captura de tela 2026-11-30 211457" src="https://github.com/user-attachments/assets/18ae60ef-c7e1-452f-aa29-db42e5c3d3b0" />
 
-## Antes de publicar
+<img width="1886" height="722" alt="Captura de tela 2026-11-30 211517" src="https://github.com/user-attachments/assets/eace8849-1943-4bc9-a43f-1d8c616c0ab4" />
 
-Edite `src/dados.js` e confira:
-- cidade;
-- texto de apresentação;
-- links dos repositórios dos projetos;
-- e-mail e LinkedIn.
+<img width="1885" height="996" alt="Captura de tela 2026-11-30 211533" src="https://github.com/user-attachments/assets/e047a0aa-efd8-4e37-a1eb-aab91d798c9c" />
 
-O GitHub já está configurado com o perfil informado. O terceiro projeto usa um link genérico até você colocar o repositório correto.
+<img width="1896" height="967" alt="Captura de tela 2026-11-30 211556" src="https://github.com/user-attachments/assets/2e3f4381-9fe2-47a1-b699-6b5a0f83ea7d" />
 
-## Gerar versão de produção
-
-```bash
-npm run build
-```
-
-Os arquivos prontos para publicação serão gerados na pasta `dist`.
-
-## Estrutura
-
-- `src/dados.js`: textos e listas de conteúdo da página.
-- `src/components/`: um componente para cada seção e o componente `CardProjeto`.
-- `src/style.css`: estilos e adaptação para celular.
-- `public/images/`: imagens ilustrativas dos projetos.
-- `public/favicon.svg`: ícone da página.
+<img width="1843" height="1018" alt="Captura de tela 2026-11-30 211608" src="https://github.com/user-attachments/assets/b3df898e-5601-466f-a876-cb9c73660a8d" />
